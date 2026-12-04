@@ -9,7 +9,7 @@ library only; deterministic; exits 0.
 
 import os
 
-LINE = "He opens the fridge like it owes him answers, then feeds me like it's a favour. I sleep on his laptop. 10/10 servant."
+LINE = "He buys the expensive food, I eat the box. He closes doors, I scream. I nap on his laptop. 10/10 servant."
 
 
 def main():
